@@ -2,23 +2,23 @@
 
 ![alephzeroLogo](https://github.com/user-attachments/assets/d0759a0f-80d6-4456-950e-ad3fcf28afe8)
 
-Aleph-Zero es una aplicación de representación de expresiones matemáticas y cálculo simbólico inspirada en apps populares como [GeoGebra](https://www.geogebra.org/) o [Symbolab](https://es.symbolab.com/).
+Aleph-Zero is an application for graphing mathematical expressions and symbolic computation inspired by popular apps such as [GeoGebra](https://www.geogebra.org/) or [Symbolab](https://es.symbolab.com/).
 
-Esta aplicación ha sido desarrollada como proyecto final del ciclo de Desarrollo de Aplicaciones Multiplataforma en el [IES Gran Capitán](https://www.iesgrancapitan.org/) de Córdoba por:
+This application has been developed as the final project for the Multiplatform Application Development course at [IES Gran Capitán](https://www.iesgrancapitan.org/) in Córdoba by:
 - Rafael Francisco Jiménez Rayo [@Sinbelisk](https://github.com/Sinbelisk)
 - Pablo Martínez Pedrosa [@PhiNix](https://github.com/lPhiNix)
 
 
 ---
-En esta wiki encontrarás información como:
-- Información general sobre la aplicación (uso, capacidades, características, limitaciones...)
-- Arquitectura y diseño de la aplicación
-- Información detallada de despliegue (con Docker y opción manual)
-- Información de como clonar el repositorio para hacer modificaciones o contribuir
-- Futuras mejoras planteadas para la aplicación y fallos actuales
-- FAQ y resolución de problemas
-- Créditos y referencias (librerías utilizadas
+In this wiki you will find information such as:
+- General information about the application (usage, capabilities, features, limitations, etc.)
+- Application architecture and design
+- Detailed deployment information (with Docker and manual option)
+- Information on how to clone the repository to make modifications or contribute
+- Planned future improvements for the application and current known issues
+- FAQ and troubleshooting
+- Credits and references (used libraries)
 
 ---
 
-> [Enlace al repositorio](https://github.com/iesgrancapitan-proyectos/202425dam-junio-alephzero-graphic-calculator) • Licencia MIT
+> [Link to the repository](https://github.com/iesgrancapitan-proyectos/202425dam-junio-alephzero-graphic-calculator) • MIT License
