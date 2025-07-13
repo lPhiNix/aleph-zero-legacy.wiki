@@ -1,6 +1,6 @@
 # Aleph-Zero Graphic Calculator
 
-![alephzeroLogo](https://github.com/user-attachments/assets/d0759a0f-80d6-4456-950e-ad3fcf28afe8)
+<img width="1024" height="1024" alt="alephzeroLogo" src="https://github.com/user-attachments/assets/a9352afa-e894-43fc-b24e-a6750d659673" />
 
 Aleph-Zero is an application for graphing mathematical expressions and symbolic computation inspired by popular apps such as [GeoGebra](https://www.geogebra.org/) or [Symbolab](https://es.symbolab.com/).
 
