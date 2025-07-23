@@ -21,4 +21,4 @@ In this wiki you will find information such as:
 
 ---
 
-> [Link to the repository](https://github.com/iesgrancapitan-proyectos/202425dam-junio-alephzero-graphic-calculator) • MIT License
+> [Link to the repository](https://github.com/lPhiNix/aleph-zero-graphic-calculator) • MIT License
